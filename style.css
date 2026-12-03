@@ -5,7 +5,9 @@ body{
     border-image: fill;
     background-attachment: fixed;
     background-size: cover;
-    background-color: #8b4447;
+     background-image: url(
+        white-wood-texture-background.jpg
+    );
 }
 .container{
     padding: 10px 10%;
