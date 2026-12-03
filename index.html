@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/1441edfddd.js" crossorigin="anonymous"></script>
+    <title>COS 107 Assignemnt</title>
+</head>
+<body>
+    <div id="header">
+          <div class="container">
+              <nav>
+                 <h1 class="logo"> Benjamin Obanijesu's Presentation </h1>
+                  <ul class="list hide">
+                     <li><a href="#about">About</a></li>
+                     <li><a href="#1">1</a></li>
+                     <li><a href="#2">2</a></li>
+                     <li><a href="#3">3</a></li>
+                     <li><a href="#4">4</a></li>
+                     <li><a href="#5">5</a></li>
+                     <li><a href="#6">6</a></li>
+                 </ul>
+               </nav>
+               <div>
+                  <h1>About me</h1>
+                  <p>My name is Benjamin Obanijesu Joshua. My Matric No. 26/0361. I will be presenting on each of the following as you go along with me.</p>
+               </div>
+          </div>
+    </div>
+    <!--1-->
+    <div id="1">
+         <div class="container1">
+              <div class="row">
+                   <div class="1-col-1">
+                        <h1 class="sub-title"> Lists </h1>
+                        <p>HTML lists help to arrange related information so that it is easier to read. An ordered list is used when items must follow a particular sequence or ranking. The browser displays numbers beside its items. An unordered list is suitable when the order of the items does not matter, and the browser displays bullet points. Each item in either list is written inside the li tag.</p>
+                            <h2>Example of an Ordered List</h2>
+                            <ol>
+                                <li>Attend a lecture</li>
+                                <li>Take notes</li>
+                                <li>Review the lesson</li>
+                                <li>Complete the assignment</li>
+                                <li>Read ahead for the next class</li>
+                            </ol>
+                            <h3>Example of an Unordered List</h3>
+                            <ul>
+                                <li>Notebook</li>
+                                <li>Pencil</li>
+                                <li>Eraser</li>
+                                <li>Highlighter</li>
+                                <li>Textbook</li>
+                            </ul>
+                   </div>
+              </div> 
+         </div>
+    </div>
+    <!--2-->
+    <div id="2">
+         <h1>EXTERNAL LINKING USING THE ID ATTRIBUTE</h1>
+         <p>External linking with an ID allows a link to open another webpage and take the visitor directly to a particular part of that page instead of its beginning. To do this, the destination element is given a unique id. The link then contains the destination webpage address followed by a hash symbol (#) and that exact ID name.</p>
+           <p> For example, the destination page can contain a section with id="contact-section". A link on another page can point to contact.html#contact-section.
+         </p>
+        <p><a href="contact.html#contact-section">Visit the contact section on the contact page</a>
+        </p>
+    </div>
+    <!--3-->
+    <div id="3">
+         <h1>HTML FORMS AND DIFFERENT TYPES OF FORM INPUTS</h1>
+         <p>VAn HTML form is used to collect details entered by a visitor. The form is enclosed by the <form> and </form> tags. Input fields are added to collect different kinds of information. The type attribute determines what kind of field the browser displays.</p>
+         <ul>
+            <li>
+                <strong>Text</strong>
+                : Creates a sigle-line field for information such as a person's name.
+            </li>
+            <li>
+                <strong>Password</strong>
+                : Hides the characters entered by the user.
+            </li>
+            <li>
+                <strong>Email</strong>
+                :  Provides a field for an email address and checks that it has a valid email format.
+            </li>
+         </ul>
+         <h2>Example of an HTML Form</h2>
+         <form action="#" method="post">
+            <label for="fullname">Fullname:</label>
+             <input type="text" id="fullname" name="fullname">
+             <br>
+             <br>
+             <label for="email">Email Address:</label>
+             <input type="email" name="email" id="email">
+             <br>
+             <br>
+             <label for="password">Password:</label>
+             <input type="password" name="password" id="password">
+             <br>
+             <br>
+             <p>Level</p>
+             <input type="radio" id="level100" name="level" value="100">
+             <label for="level100">100 Level</label>
+             <input type="radio" name="level" id="level200">
+             <label for="label200">200 Level</label>
+             <br>
+             <br>
+            <label for="course">Select Course:</label>
+            <select name="course" id="course">
+                <option value>Choose a course</option>
+                <option value="Software Engineering">Software Engineering</option>
+                <option value="Computer Science">Computer Science</option>
+                <option value="Information Technology">Information Technology</option>
+            </select>
+            <br>
+            <br>
+            <input type="submit" value="Submit">
+            <input type="reset" value="Clear">
+         </form>
+    </div>
+    <!--4-->
+    <div id="4">
+         <h1>HTML TABLES</h1>
+         <p>HTML tables are used to arrange information in rows and columns. They are useful when presenting details such as student records, scores or class schedules. The table tag creates the table, tr creates a row, th creates a heading cell, and td holds ordinary information in a cell. Tables are intended for displaying related data, not for arranging the overall design of a webpage.</p>
+            <table>
+                <tr>
+                    <th>Name</th>
+                    <th>Age</th>
+                </tr>
+                <tr>
+                    <td>Samuel</td>
+                    <td>16</td>
+                </tr>
+            </table>
+    </div>
+    <!--5-->
+    <div id="5">
+         <h1>HTML SEMANTIC TAGS</h1>  
+         <p>Semantic tags are HTML elements whose names describe the kind of content they contain. They make a webpage structure easier for developers to understand and help browsers, search engines and assistive technologies identify important areas of a page. They provide clearer meaning than using generic div elements for every part of a webpage.</p>
+         <ul>
+            <li>
+                <strong>header</strong>
+                    : Holds introductory content, such as a page title or logo.
+            </li>
+            <li>
+                <strong>nav</strong>
+                    :  Contains the main navigation links.
+            </li>
+            <li>
+                <strong>main</strong>
+                    : Identifies the main content of the webpage.
+            </li>
+            <li>
+                <strong>section</strong>
+                    : Groups content that belongs to the same topic.
+            </li>
+            <li>
+                <strong>article</strong>
+                    : Holds independent content, such as a news story or blog post.
+            </li>
+            <li>
+                <strong>aside</strong>
+                    : Contains additional information related to the main content.
+            </li>
+            <li>
+                <strong>footer</strong>
+                    : Appears at the bottom and may contain copyright details or contact information.
+            </li>
+         </ul>
+         <h2>Example of Semantic Tags</h2>
+         <h3>Software Engineering Group B</h3>
+         <h4>About This Project</h4>
+         <footer>© 2026 Software Engineering Group B</footer>
+    </div>
+    <!--6-->
+    <div id="6">
+        <h1>HTML CHARACTERS (HTML ENTITIES)</h1>
+        <p>Some characters have special functions in HTML. For example, the less-than and greater-than signs are used to form HTML tags. Writing these characters directly in certain places may cause the browser to interpret them as code. HTML entities are character codes used to display reserved characters and special symbols correctly. An entity begins with an ampersand (&) and ends with a semicolon (;).</p>
+        <h2>Common HTML Entities</h2>
+        <ul>
+            <li>
+                <strong>&nbsp</strong>
+                ; displays a non-breaking space.
+            </li>
+            <li>
+                <strong>&lt;</strong>
+                 displays the less-than sign: <
+            </li>
+            <li>
+                <strong>&gt;</strong>
+                 displays the greater-than sign: >
+            </li>
+            <li>
+                <strong>&amp;</strong>
+                 displays the ampersand: &
+            </li>
+            <li>
+                <strong>&quot;</strong>
+                 displays a double quotation mark: "
+            </li>
+            <li>
+                <strong>&copy;</strong>
+                 displays the copyright symbol: ©
+            </li>
+            <li>
+                <strong>&reg;</strong>
+                 displays the registered trademark symbol: ®
+            </li>
+        </ul>
+    </div>
+</body>
+</html>

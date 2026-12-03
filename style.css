@@ -1,0 +1,66 @@
+html{
+    scroll-behavior: smooth;
+}
+body{
+    border-image: fill;
+    background-attachment: fixed;
+    background-size: cover;
+    background-image: url(
+        white-wood-texture-background.jpg
+    );
+}
+.container{
+    padding: 10px 10%;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+logo{
+    font-style: italic;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 900;
+    font-size: 28pt;
+    font-variant: small-caps;
+    /* color: #100936; */
+}
+nav ul li{
+    display: inline-block;
+    list-style:none;
+    margin: 10px 20px;
+}
+nav ul li a{
+    color: #084480;
+    text-decoration: none;
+    font-size: 18px;
+    position: relative;
+}
+nav ul li a::after{
+    content: '';
+    width: 0;
+    height: 3px;
+    background: #554cd1c7;
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    transition: 0.5s;
+}
+nav ul li a:hover::after{
+    width: 100%;
+}
+.header-text{
+    margin-top: 20%;
+    font-size: 30px;
+    font-family: 'Times New Roman', Times, serif;
+}
+.header-text h1{
+    font-size: 60px;
+    margin-top: 20px;
+}
+/* About */
+#about{
+    padding: 80px 0;
+    color: #0e1419;
+}
